@@ -1,0 +1,4 @@
+aws_region   = "eu-central-1"
+cluster_name = "fullcycle-eks"
+vpc_id       = "vpc-xxxxxxx"
+subnets      = ["subnet-xxxxxx","subnet-yyyyyy"]
